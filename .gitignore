@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+
+# Audio and transcript outputs (optional, comment out if you want to keep them)
+*.wav
+*.mp3
+*.m4a
+*.txt

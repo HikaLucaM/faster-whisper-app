@@ -12,7 +12,11 @@ Upload an audio file (mp3, wav, m4a), select model, and transcribe locally using
 """)
 
 uploaded_file = st.file_uploader("Upload audio file", type=["mp3", "wav", "m4a"])
-model_size = st.selectbox("Model size", ["small", "medium"], index=0)
+model_size = st.selectbox(
+    "Model size",
+    ["tiny", "base", "small", "medium", "large-v2"],
+    index=2
+)
 
 if uploaded_file:
     st.audio(uploaded_file)
